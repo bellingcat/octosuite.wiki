@@ -15,7 +15,5 @@
 - [x] Searches commits (can also be used with dorks)
 - [x] Easily updates with the 'update' command (Github alt)
 - [x] Automatically logs network activity (.logs folder)
-- [x] Users can view, read and delete log files
-
-> **Note**:
-The update command is only available in the GitHub alt, as PyPI packages can easily be update with pip.
+- [x] Users can view, read and delete log files.
+***
