@@ -12,7 +12,7 @@ sudo ./octosuite
 ![Screenshot_20220414-004507](https://user-images.githubusercontent.com/74001397/163282716-41ace7fc-ee04-4c95-985e-68dd3286682c.jpg)
 
 ***
-> octosuite should be able to start with the below commands on non-linux machines
+> OctoSuite should be able to start with the below commands on non-linux machines
 
 ## Windows 
 ```
