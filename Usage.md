@@ -25,5 +25,5 @@ python3 octosuite
 ```
 
 > **Note**:
- Upon launch, octosuite will attempt to create a .logs folder where session logs will be stored.
+ Upon launch, OctoSuite will attempt to create a .logs folder (if it does not already exist) where session logs will be stored.
 >> Termux users (non-rooted) will have to manually create the folder with command 'mkdir .logs'
