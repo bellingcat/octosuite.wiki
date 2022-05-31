@@ -11,10 +11,10 @@ Octosuite features support subcommands. The following are basic commands that wi
 | version | Version info
 
 
-> The following are subcommands for the 'help' command.
-The syntax for subcommands is 
+> **Note**:
+The following are subcommands for the 'help' command.
+>> The syntax for subcommands is 
 *[core command]:[subcommand]*.
-
 
 **Example**:
 
@@ -32,4 +32,5 @@ help:user
 | search  | List all target discovery commands
 | update  | List all program update management commands |
 
-> If an invalid command is entered, Octosuite will not print out anything, it will instead return the command prompt, this will go on as long as invalid commands are being entered.
+> **Note**:
+If an invalid command is entered, Octosuite will not print out anything, it will instead return the command prompt, this will go on as long as invalid commands are being entered.
