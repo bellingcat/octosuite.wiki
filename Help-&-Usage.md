@@ -1,4 +1,4 @@
-Octosuite features support subcommands. The following are basic commands that will help users with the subcommands
+Octosuite features support subcommands. The following are basic commands that will get you started with other commands.
 
 ## Basic commands
 | Command | Description |
@@ -11,10 +11,18 @@ Octosuite features support subcommands. The following are basic commands that wi
 | version | Version info
 
 
-The following are subcommands for the 'help' command.
+> The following are subcommands for the 'help' command.
 The syntax for subcommands is 
-*[core command]:[subcommand]*
-eg. use the command *help:user* to list all user investigation commands
+*[core command]:[subcommand]*.
+
+
+**Example**:
+
+To list all user investigation commands, you use the following command:
+```
+help:user
+```
+
 ## Help subcommands
 | Command | Description |
 |---------|:-----------:|
@@ -24,3 +32,4 @@ eg. use the command *help:user* to list all user investigation commands
 | search  | List all target discovery commands
 | update  | List all program update management commands |
 
+> If an invalid command is entered, Octosuite will not print out anything, it will instead return the command prompt, this will go on as long as invalid commands are being entered.
