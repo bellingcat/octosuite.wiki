@@ -1,4 +1,3 @@
-# Usage 
 ## Linux
 ```
 sudo chmod +x octosuite
