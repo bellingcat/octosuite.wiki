@@ -1,4 +1,3 @@
-# Installation
 ## Clone from Github
 ```
 git clone https://github.com/rly0nheart/octosuite.git
