@@ -2,6 +2,14 @@
 Octosuite has been succesfully!
 To launch it, just enter ``octosuite`` in your terminal, that should open a session.
 
+> **Note**:
+ Upon launch, Octosuite will attempt to create 3 directories (.logs, output, downloads) if they don't already exist.
+* .logs: is where the logs of each session will be kept.
+* output: is where csv files will be kept.
+* download: is where the source code from the ``source`` command will be stored.
+
+>> Termux users (non-rooted) will have to manually create the directories.
+
 Now it's time to start investigating.
 Octosuite features work with subcommands.
 The following are basic commands that will get you started.
