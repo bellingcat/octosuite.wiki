@@ -1,5 +1,5 @@
 
-Octosuite has been succesfully!
+Octosuite has been installed succesfully!
 To launch it, just enter ``octosuite`` in your terminal, that should open a session.
 
 > **Note**:
