@@ -2,11 +2,10 @@
 Octosuite has been installed succesfully!
 To launch it, just enter ``octosuite`` in your terminal, that should open a session.
 
-> **Note**:
- Upon launch, Octosuite will attempt to create 3 directories (.logs, output, downloads) if they don't already exist.
+> Upon launch, Octosuite will attempt to create 3 directories (.logs, output, downloads) if they don't already exist.
 * .logs: is where the logs of each session will be kept.
 * output: is where csv files will be kept.
-* download: is where the source code from the ``source`` command will be stored.
+* downloads: is where the source code from the ``source`` command will be stored.
 
 >> Termux users (non-rooted) will have to manually create the directories.
 
@@ -27,11 +26,11 @@ The following are basic commands that will get you started.
 > **Note**:
 The following are subcommands for the ``help`` command. This means that you can use other commands together with ``help``.
 >> The syntax for subcommands is 
-``[core command]:[subcommand]``.
+``[core command]:[subcommand]``
 
 **Example**:
 
-To list all user investigation commands, you use the following:
+To list all user investigation commands, you use the following command:
 ```
 help:user
 ```
