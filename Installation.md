@@ -13,9 +13,9 @@ After that is done, run the following command to build octosuite:
 ```
 python setup.py sdist bdist_wheel
 ```
-This will create a tar and wheel file in the dist directory.
+This will create a tarball and wheel file in the dist directory.
 
-Now run the following command to install octosuite
+Now run the following command to install octosuite:
 ```
 pip install dist/octosuite-[current.version.tag]-py3-none-any.whl
 ```
@@ -31,7 +31,7 @@ The installation will take less than a minute to complete.
 Installing octosuite from [PyPI](https://pypi.org/project/octosuite)
 is simple and straight forward.
 
-Run the following command:
+Simply run the following command:
 ```
 pip install octosuite
 ```
