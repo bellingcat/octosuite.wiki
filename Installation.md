@@ -17,8 +17,13 @@ This will create a tar and wheel file in the dist directory.
 
 Now run the following command to install octosuite
 ```
-pip install dist/octosuite-[version.tag]-py3-none-any.whl
+pip install dist/octosuite-[current.version.tag]-py3-none-any.whl
 ```
+**Example**:
+```
+pip install dist/octosuite-2.2.1-py3-none-any.whl
+```
+
 The installation will take less than a minute to complete.
 
 ***
