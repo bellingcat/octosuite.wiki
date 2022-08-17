@@ -41,5 +41,5 @@ This will begin the installation.
 
 # Windows
 
-Executable 
+Download the latest (recommended) Windows [executable](https://github.com/rly0nheart/octosuite/releases/download) in release
 ![octosuite_exe](https://user-images.githubusercontent.com/74001397/185150077-5753cbce-490e-4867-a7d7-ab7ab5912741.png)
