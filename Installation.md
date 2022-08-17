@@ -1,3 +1,4 @@
+# Linux
 ## Clone from Github
 Firstly, clone the repository
 ```
@@ -37,3 +38,5 @@ pip install octosuite
 ```
 
 This will begin the installation.
+
+# Windows
