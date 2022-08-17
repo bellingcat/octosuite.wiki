@@ -40,3 +40,6 @@ pip install octosuite
 This will begin the installation.
 
 # Windows
+
+Executable 
+![octosuite_exe](https://user-images.githubusercontent.com/74001397/185150077-5753cbce-490e-4867-a7d7-ab7ab5912741.png)
