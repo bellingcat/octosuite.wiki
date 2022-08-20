@@ -54,7 +54,7 @@ This will begin the installation.
 
 * Since it is console based, you will have to open the terminal and enter the following command to launch it:
 
-``Desktop/Octosuite.app/Contents/Mac OS/Octosuite``
+``Desktop/Octosuite.app/Contents/MacOS/Octosuite``
 
 ![octosuite_app](https://user-images.githubusercontent.com/74001397/185748529-82c6dfd2-4e97-4b17-b355-51b0c253b4f0.png)
 
