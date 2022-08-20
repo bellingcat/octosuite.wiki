@@ -45,7 +45,8 @@ This will begin the installation.
 
 * Then, double click it to launch
 
-![octosuite_exe](https://user-images.githubusercontent.com/74001397/185150077-5753cbce-490e-4867-a7d7-ab7ab5912741.png)
+![octosuite_exe](https://user-images.githubusercontent.com/74001397/185751795-a07d3311-ff71-4b4e-96b2-1c8c7b688a83.png)
+
 
 # Mac OS
 * Download the latest (recommended) OSX .app file
