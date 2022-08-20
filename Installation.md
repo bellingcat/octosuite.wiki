@@ -41,5 +41,28 @@ This will begin the installation.
 
 # Windows
 
-Download the latest (recommended) Windows [executable](https://github.com/rly0nheart/octosuite/releases) in release
+* Download the latest (recommended) Windows [.exe](https://github.com/rly0nheart/octosuite/releases) file
+
+* Then, double click it to launch
+
 ![octosuite_exe](https://user-images.githubusercontent.com/74001397/185150077-5753cbce-490e-4867-a7d7-ab7ab5912741.png)
+
+# Mac OS
+* Download the latest (recommended) OSX .app file
+
+* Move the .app file to the Desktop
+
+* Since it is console based, you will have to open the terminal and enter the following command to launch it:
+
+``Desktop/Octosuite.app/Contents/Mac OS/Octosuite``
+
+![octosuite_app](https://user-images.githubusercontent.com/74001397/185748529-82c6dfd2-4e97-4b17-b355-51b0c253b4f0.png)
+
+![octosuite_app1](https://user-images.githubusercontent.com/74001397/185748591-faadde97-7505-4233-a374-dac9268bcc6d.png)
+
+# Note
+> The .app file has been tested only on *MacOS High Sierra 10.13.6*
+>> The .exe file has been tested on *Windows 10* and *Windows 11*
+>>> The .app and .exe files are still in beta, and might contain some unnoticed bugs.
+Feel free to open an issue if that's the case.
+
