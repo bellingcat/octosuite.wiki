@@ -41,7 +41,7 @@ This will begin the installation.
 
 # Windows
 
-* Download the latest (recommended) Windows [.exe](https://github.com/rly0nheart/octosuite/releases) file
+* Download the latest (recommended) Windows executable available in [release](https://github.com/rly0nheart/octosuite/releases)
 
 * Then, double click it to launch
 
@@ -49,9 +49,9 @@ This will begin the installation.
 
 
 # Mac OS
-* Download the latest (recommended) OSX .app file
+* Download the latest (recommended) OSX app file available in [release](https://github.com/rly0nheart/octosuite/releases)
 
-* Move the .app file to the Desktop
+* Move the downloaded file to the Desktop
 
 * Since it is console based, you will have to open the terminal and enter the following command to launch it:
 
