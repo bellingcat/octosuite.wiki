@@ -40,12 +40,19 @@ pip install octosuite
 This will begin the installation.
 
 # Windows
+* Download the latest (recommended) zip containing the Windows executable available in [release](https://github.com/rly0nheart/octosuite/releases)
 
-* Download the latest (recommended) Windows executable available in [release](https://github.com/rly0nheart/octosuite/releases)
+> Once downloaded, extract the zip and find the *Octosuite.exe* file
 
-* Then, double click it to launch
+![octosuite_gui_exe](https://user-images.githubusercontent.com/74001397/186887112-224b6061-233c-4ee8-8510-159006ca9dc1.png)
 
-![octosuite_exe](https://user-images.githubusercontent.com/74001397/185751795-a07d3311-ff71-4b4e-96b2-1c8c7b688a83.png)
+> Then, double click it to launch Octosuite
+
+![octosuite_gui_exe (1)](https://user-images.githubusercontent.com/74001397/186887292-d7132525-c10c-41a8-b75a-746084b5f71a.png)
+
+![octosuite_gui_exe (2)](https://user-images.githubusercontent.com/74001397/186888173-144e74fe-f947-409a-b612-1c4da19ebc3d.png)
+![octosuite_gui_exe (4)](https://user-images.githubusercontent.com/74001397/186888180-c9ca78fb-0729-4215-a059-a2280e5ce3e5.png)
+
 
 
 # Mac OS
@@ -66,4 +73,3 @@ This will begin the installation.
 >> The .exe file has been tested on *Windows 10* and *Windows 11*
 >>> The .app and .exe files are still in beta, and might contain some unnoticed bugs.
 Feel free to open an issue if that's the case.
-
