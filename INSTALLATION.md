@@ -39,6 +39,28 @@ pip install octosuite
 
 This will begin the installation.
 
+If you end up accepting this PR then please update the wiki with the following instructions for Docker based setup - 
+
+# Docker
+
+1. Clone the repo 
+
+```
+git@github.com:bellingcat/octosuite.git
+```
+
+2. Build the Docker container image
+
+```
+docker build --tag octosuite .
+```
+
+3. Run the Docker container
+
+```
+docker run -it octosuite
+```
+
 # Windows
 * Download the latest (recommended) zip containing the Windows executable available in [release](https://github.com/rly0nheart/octosuite/releases)
 
