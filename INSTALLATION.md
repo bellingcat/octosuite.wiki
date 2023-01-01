@@ -71,20 +71,39 @@ docker run -it octosuite
 
 
 # Mac OS
-* Download the latest (recommended) OSX app file available in [release](https://github.com/rly0nheart/octosuite/releases)
+**1. Download the latest (recommended) disk image (.dmg) file available in [release](https://github.com/rly0nheart/octosuite/releases)**
 
-* Move the downloaded file to the Desktop
+**2. Open a terminal window**
 
-* Since it is console based, you will have to open the terminal and enter the following command to launch it:
+on your Mac, do one of the following:
+* Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal.
+* In the Finder , open the /Applications/Utilities folder, then double-click Terminal.
 
-``Desktop/Octosuite.app/Contents/MacOS/Octosuite``
+**3. Mount the .dmg file**
 
-![octosuite_app](https://user-images.githubusercontent.com/74001397/185748529-82c6dfd2-4e97-4b17-b355-51b0c253b4f0.png)
+Use the ``hdiutil`` command to mount the .dmg file as follows
+```
+hdiutil attach /path/to/file.dmg
+```
 
-![octosuite_app1](https://user-images.githubusercontent.com/74001397/185748591-faadde97-7505-4233-a374-dac9268bcc6d.png)
+**3. Install the .app file**
 
-# Note
+After mounting the .dmg file, the image will be mounted to /Volumes/<image>.
+You will be able to see the OctoSuite .app file in the folder.
+Now run the following command to copy the .app file to the Applications folder
+```
+sudo cp -rf "/Volumes/OctoSuite v*.app" /Applications
+```
+## Note
+> The * symbol should be replaced with the current version tag
+
+**4. Run the .app file**
+
+In the Finder , open the /Applications folder, then look for OctoSuite.
+Once found, right-click the file and select 'Show Package Contents' and navigate to Contents/MacOS, in the MacOs directory you will see a file named OctoSuite, double-click it and OctoSuite should start
+
+## Note
 > The .app file has been tested only on *MacOS High Sierra 10.13.6*
 >> The .exe file has been tested on *Windows 10* and *Windows 11*
->>> The .app and .exe files are still in beta, and might contain some unnoticed bugs.
+>>> The .app file is still in beta, and might contain some unnoticed bugs.
 Feel free to open an issue if that's the case.
