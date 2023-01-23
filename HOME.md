@@ -4,5 +4,3 @@
 # Overview
 Octosuite is an open-source lightweight yet advanced osint framework that targets GitHub users and organizations. With over 20+ features, Octosuite only runs on 2 external dependencies.
 And returns the gathered intelligence in a well and highly readable format.
-
-This is simply a way of gathering Github osint like a God!🔥
