@@ -81,15 +81,36 @@ docker run -it octosuite
 
 
 # Mac OS
-**1. Download the latest (recommended) disk image (.dmg) file available in [release](https://github.com/rly0nheart/octosuite/releases)**
+## GUI
+The GUI is not packages into .app or .dmg so you will need to have python installed and download a zip file containing the GUI for MacOS from the [release](https://github.com/rly0nheart/octosuite/releases) page
 
-**2. Open a terminal window**
+**1. Open a terminal window
+
+on your Mac, do one of the following:
+* Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal.
+* In the Finder , open the /Applications/Utilities folder, then double-click Terminal.**
+
+**2. Move to the directory that contains the GUI**
+
+![Screen Shot 2023-01-26 at 9 17 47 PM](https://user-images.githubusercontent.com/74001397/214934579-bffcd38e-4bc0-4e8d-9c8f-cee6481be94c.png)
+
+**3. Install dependencies**
+Use the command ``pip install -r requirements.txt`` to install all dependencies
+![Screen Shot 2023-01-26 at 9 20 23 PM](https://user-images.githubusercontent.com/74001397/214936042-33bc4b2d-bff8-44e2-aff1-a06c0916a2fc.png)
+
+**4. Run the GUI**
+To run/start the GUI, you can run the following command ``python3 octosuite.py``
+
+![Screen Shot 2023-01-26 at 9 27 22 PM](https://user-images.githubusercontent.com/74001397/214936393-760195bb-629d-4c0b-af3d-d00fe74f75c8.png)
+
+## CLI
+**1. Open a terminal window**
 
 on your Mac, do one of the following:
 * Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal.
 * In the Finder , open the /Applications/Utilities folder, then double-click Terminal.
 
-**3. Mount the .dmg file**
+**2. Mount the .dmg file**
 
 Use the ``hdiutil`` command to mount the .dmg file as follows
 ```
