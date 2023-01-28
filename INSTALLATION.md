@@ -82,7 +82,7 @@ docker run -it octosuite
 
 # Mac OS
 ## GUI
-The GUI is not packages into .app or .dmg so you will need to have python installed and download a zip file containing the GUI for MacOS from the [release](https://github.com/rly0nheart/octosuite/releases) page
+The GUI is not packaged into .app or .dmg so you will need to have python installed and download a zip file containing the GUI for MacOS from the [release](https://github.com/rly0nheart/octosuite/releases) page
 
 **1. Open a terminal window
 
