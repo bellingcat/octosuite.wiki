@@ -45,3 +45,6 @@ help:user
 | user    | List all user investigation commands
 | search  | List all target discovery commands
 | source | (beta) List all source code downloaing commands (for developers)
+
+# CLI
+Octosuite can also be used with command line arguments, to do so, simply run `octosuite --help` in your terminal, to see all available flags and options
