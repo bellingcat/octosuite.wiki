@@ -1,7 +1,6 @@
 
 Octosuite has been installed succesfully!
 To launch it, just run ``octosuite`` in your terminal, that should open a session.
-> Or if you prefer to run it with command-line arguments, you can simply run `octosuite --help` this will return a help message and some basic examples for using OctoSuite with arguments
 
 >> Upon launch, Octosuite will attempt to create 3 directories (.logs, output, downloads) if they don't already exist.
 * .logs: is where the logs of each session will be kept.
