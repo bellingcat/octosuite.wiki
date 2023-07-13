@@ -2,10 +2,9 @@
 Octosuite has been installed succesfully!
 To launch it, just run ``octosuite`` in your terminal, that should open a session.
 
->> Upon launch, Octosuite will attempt to create 3 directories (.logs, output, downloads) if they don't already exist.
-* .logs: is where the logs of each session will be kept.
-* output: is where csv files will be kept.
-* downloads: is where the source code from the ``source`` command will be stored.
+> Upon launch, Octosuite will attempt to check for updates and create 2 directories (.octosuite-logs, octosuite-output) if they don't already exist.
+* .octosuite-logs: is where the logs of each session will be kept.
+* octosuite-output: is where csv files will be kept.
 
 Now it's time to start investigating.
 Octosuite features work with subcommands.
@@ -20,7 +19,6 @@ The following are basic commands that will get you started.
 | exit    | Close session|
 | clear   | Clear screen |
 | about   | Program info |
-| author  | Author info |
 ***
 The following are subcommands for the ``help`` command.
 This means that you can use other commands together with ``help``.
@@ -43,141 +41,132 @@ help:user
 | repo    | List all repository investigation commands |
 | user    | List all user investigation commands
 | search  | List all target discovery commands
-| source | (beta) List all source code downloaing commands (for developers)
 
 # CLI
-Octosuite can also be used with command line arguments, to do so, simply run `octosuite --help` in your terminal, to see all available flags and options.
+Octosuite can also be used with command line arguments, to do so, simply run `octosuite-cli --help` in your terminal, to see all available flags and options.
 ```
-usage:
+usage: 
     Basic Usage
     ===========
 
         Get User Profile Info
         ---------------------
-        octosuite --method user_profile --username <username>
+        octosuite-cli --method user_profile --username <username>
 
         Get User Repos
         --------------
-        octosuite --method user_repos --username <username>
+        octosuite-cli --method user_repos --username <username>
 
-        Get Organi[sz]ation Profile Info
+        Get Organisation Profile Info
         -----------------------------
-        octosuite --method org_profile --organization <organization_name>
+        octosuite-cli --method org_profile --organisation <organisation_name>
 
-        Get Organi[sz]ation Repos
+        Get Organisation Repos
         -----------------------------
-        octosuite --method org_repos --organization <organization_name>
+        octosuite-cli --method org_repos --organisation <organisation_name>
 
+        
+        Get Repository Profile Info
+        ---------------------------
+        octosuite-cli --method repo_profile --username <username> --repository <repo_name>
 
-        Get Repo Profile Info
-        ---------------------
-        octosuite --method repo_profile --username <username> --repository <repo_name>
-
-        Get Repo Forks
-        --------------
-        octosuite --method repo_forks --username <username> --repository <repo_name>
-
-
-
+        Get Repository Forks
+        --------------------
+        octosuite-cli --method repo_forks --username <username> --repository <repo_name>
+        
+    
+    
     Searching
     =========
 
         Search Users
         ------------
-        octosuite --method users_search --query <query>
+        octosuite-cli --method users_search --query <query>
 
-
+        
         Search Issues
         -------------
-        octosuite --method issues_search --query <query>
+        octosuite-cli --method issues_search --query <query>
 
-
+        
         Search Commits
         --------------
-        octosuite --method commits_search --query <query>
-
+        octosuite-cli --method commits_search --query <query>
+        
 
         Search Topics
         -------------
-        octosuite --method topics_search --query <query>
-
+        octosuite-cli --method topics_search --query <query>
+        
 
         Search Repositories
         -------------------
-        octosuite --method repos_search --query <query>
+        octosuite-cli --method repos_search --query <query>
 
     Log Management
     ==============
 
         View logs
         ---------
-        octosuite --method view_logs
+        octosuite-cli --method view_logs
 
         Read log
         --------
-        octosuite --method read_log --log-file <log_file>
+        octosuite-cli --method read_log --log-file <log_file>
 
         Delete log
         ----------
-        octosuite --method delete_log --log-file <log_file>
+        octosuite-cli --method delete_log --log-file <log_file>
 
         Clear logs
         ----------
-        octosuite --method clear_logs
+        octosuite-cli --method clear_logs
 
     CSV Management
     ==============
 
         View CSV
         ---------
-        octosuite --method view_csv
+        octosuite-cli --method view_csv
 
-        Read CSV
-        --------
-        octosuite --method read_csv --csv-file <csv_file>
+        Read A Specified CSV File
+        -------------------------
+        octosuite-cli --method read_csv --file <csv_file>
 
         Delete CSV
         ----------
-        octosuite --method delete_csv --csv-file <csv_file>
+        octosuite-cli --method delete_csv --file <csv_file>
 
-        Clear CSV's
-        -----------
-        octosuite --method clear_csv
+        Clear All CSV Files
+        -------------------
+        octosuite-cli --method clear_csv
+        
 
-
-OCTOSUITE: Advanced GitHub osint framework — by
-Richard Mwewa | https://about.me/rly0nheart
+octosuite/octosuite-cli: An all-in-one GitHub open-source intelligence framework. — by Richard Mwewa (https://about.me/rly0nheart)
 
 options:
-  -h, --help            show this help message and
-                        exit
-  -m {user_email,user_profile,user_repos,user_gists,user_orgs,user_events,user_subscriptions,user_following,user_followers,user_follows,org_profile,org_repos,org_events,org_member,repo_profile,repo_contributors,repo_stargazers,repo_forks,repo_issues,repo_releases,repo_path_contents,users_search,issues_search,commits_search,topics_search,repos_search,view_logs,read_log,delete_log,clear_logs,view_csv,read_csv,delete_csv,clear_csv,about,author}, --method {user_email,user_profile,user_repos,user_gists,user_orgs,user_events,user_subscriptions,user_following,user_followers,user_follows,org_profile,org_repos,org_events,org_member,repo_profile,repo_contributors,repo_stargazers,repo_forks,repo_issues,repo_releases,repo_path_contents,users_search,issues_search,commits_search,topics_search,repos_search,view_logs,read_log,delete_log,clear_logs,view_csv,read_csv,delete_csv,clear_csv,about,author}
+  -h, --help            show this help message and exit
+  -m {user_email,user_profile,user_repos,user_gists,user_orgs,user_events,user_subscriptions,user_following,user_followers,user_follows,org_profile,org_repos,org_events,is_org_member,repo_profile,repo_contributors,repo_stargazers,repo_forks,repo_issues,repo_releases,repo_path_contents,users_search,issues_search,commits_search,topics_search,repos_search,view_logs,read_log,delete_log,clear_logs,view_csv,read_csv,delete_csv,clear_csv,about}, --method {user_email,user_profile,user_repos,user_gists,user_orgs,user_events,user_subscriptions,user_following,user_followers,user_follows,org_profile,org_repos,org_events,is_org_member,repo_profile,repo_contributors,repo_stargazers,repo_forks,repo_issues,repo_releases,repo_path_contents,users_search,issues_search,commits_search,topics_search,repos_search,view_logs,read_log,delete_log,clear_logs,view_csv,read_csv,delete_csv,clear_csv,about}
                         method
-  -u USERNAME, --username USERNAME
-                        username
-  -uB USERNAME_B, --username_b USERNAME_B
-                        username_B (used with
-                        user_follows)
-  -o ORGANIZATION, --organization ORGANIZATION, --organisation ORGANIZATION
-                        organi[sz]ation name
+  -a, --about           show program's about information
+  -c, --colours, --colors
+                        pass to run octosuite-cli with colours enabled
+  -csv, --log-to-csv    log output to a csv file
+  -f CSV_FILE, --file CSV_FILE
+                        filename (used with logs/csv management arguments)
+  -l LIMIT, --limit LIMIT
+                        output limit (used with methods that return results in bulk) (default: 10)
+  -o ORGANISATION, --organisation ORGANISATION, --organization ORGANISATION
+                        organisation name
+  -pn PATH_NAME, --path-name PATH_NAME
+                        path name (used with repo_path_contents)
+  -q QUERY, --query QUERY
+                        query (used with search arguments)
   -r REPOSITORY, --repository REPOSITORY
                         repository name
-  -p PATH_NAME, --path_name PATH_NAME
-                        path name (used with
-                        repo_path_contents)
-  -q QUERY, --query QUERY
-                        query (used with search
-                        methods)
-  -l LIMIT, --limit LIMIT
-                        output limit (used with
-                        methods that return results
-                        in bulk) (default: 10)
-  -c, --colors, --colours
-                        specify to run octosuite cli
-                        with colo[u]rs enabled
-  --csv_file CSV_FILE   csv file (used with csv
-                        management methods)
-  --log_file LOG_FILE   log file (used with logs
-                        management methods)
-  --log-to-csv          log output to a csv file
+  -u USERNAME, --username USERNAME
+                        username
+  -ub USERNAME_B, --username_b USERNAME_B
+                        username_b (used with user_follows)
+  -v, --version         show program's version number and exit
 ```
