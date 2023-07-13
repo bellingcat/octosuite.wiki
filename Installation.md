@@ -29,24 +29,10 @@ cd octosuite
 ![Screenshot 2023-01-23 032955](https://user-images.githubusercontent.com/74001397/213952232-3d31d1e7-e435-432c-80c5-2689b5ee7e7d.png)
 
 
-After that is done, run the following command to build octosuite:
+After that is done, run the following command to build  and install octosuite:
 ```
-python -m build
+pip install .
 ```
-
-![Screenshot 2023-01-23 033321](https://user-images.githubusercontent.com/74001397/213952482-e7be50ac-a1fb-41e8-a04a-6ac7b0523f62.png)
-
-This will create a tarball and wheel file in the dist directory.
-
-Now run the following command to install octosuite:
-```
-pip install octosuite-version.tag-py3-none-any.whl
-```
-
-![Screenshot 2023-01-23 033701](https://user-images.githubusercontent.com/74001397/213952676-36b3d2d7-1311-4810-b64c-bfc79f5206a9.png)
-
-The installation will take less than a minute to complete.
-
 ***
 # Docker
 
