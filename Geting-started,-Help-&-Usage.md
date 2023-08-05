@@ -51,28 +51,32 @@ usage:
 
         Get User Profile Info
         ---------------------
-        octosuite-cli --method user_profile --username <username>
+        octosuite-cli --initialise user-profile --username <username>
+
 
         Get User Repos
         --------------
-        octosuite-cli --method user_repos --username <username>
+        octosuite-cli --initialise user-repos --username <username>
+
 
         Get Organisation Profile Info
         -----------------------------
-        octosuite-cli --method org_profile --organisation <organisation_name>
+        octosuite-cli --initialise org-profile --organisation <organisation name>
+
 
         Get Organisation Repos
         -----------------------------
-        octosuite-cli --method org_repos --organisation <organisation_name>
+        octosuite-cli --initialise org-repos --organisation <organisation name>
 
         
         Get Repository Profile Info
         ---------------------------
-        octosuite-cli --method repo_profile --username <username> --repository <repo_name>
+        octosuite-cli --initialise repo-profile --username <username> --repository <repository name>
+
 
         Get Repository Forks
         --------------------
-        octosuite-cli --method repo_forks --username <username> --repository <repo_name>
+        octosuite-cli --initialise repo-forks --username <username> --repository <repository name>
         
     
     
@@ -81,92 +85,135 @@ usage:
 
         Search Users
         ------------
-        octosuite-cli --method users_search --query <query>
+        octosuite-cli --initialise users-search --query <query>
 
         
         Search Issues
         -------------
-        octosuite-cli --method issues_search --query <query>
+        octosuite-cli --initialise issues-search --query <query>
 
         
         Search Commits
         --------------
-        octosuite-cli --method commits_search --query <query>
+        octosuite-cli --initialise commits-search --query <query>
         
 
         Search Topics
         -------------
-        octosuite-cli --method topics_search --query <query>
+        octosuite-cli --initialise topics-search --query <query>
         
 
         Search Repositories
         -------------------
-        octosuite-cli --method repos_search --query <query>
+        octosuite-cli --initialise repos-search --query <query>
+
+
 
     Log Management
     ==============
 
         View logs
         ---------
-        octosuite-cli --method view_logs
+        octosuite-cli --initialise view-logs
+
 
         Read log
         --------
-        octosuite-cli --method read_log --log-file <log_file>
+        octosuite-cli --initialise read-log --file <log filename>
+
 
         Delete log
         ----------
-        octosuite-cli --method delete_log --log-file <log_file>
+        octosuite-cli --initialise delete-log --file <log filename>
+
 
         Clear logs
         ----------
-        octosuite-cli --method clear_logs
+        octosuite-cli --initialise clear-logs
+
+
 
     CSV Management
     ==============
 
         View CSV
         ---------
-        octosuite-cli --method view_csv
+        octosuite-cli --initialise view-csv
+
 
         Read A Specified CSV File
         -------------------------
-        octosuite-cli --method read_csv --file <csv_file>
+        octosuite-cli --initialise read-csv --file <csv filename>
+
 
         Delete CSV
         ----------
-        octosuite-cli --method delete_csv --file <csv_file>
+        octosuite-cli --initialise delete-csv --file <csv filename>
+
 
         Clear All CSV Files
         -------------------
-        octosuite-cli --method clear_csv
+        octosuite-cli --initialise clear-csv
         
 
 octosuite/octosuite-cli: An all-in-one GitHub open-source intelligence framework. — by Richard Mwewa (https://about.me/rly0nheart)
 
 options:
   -h, --help            show this help message and exit
-  -m {user_email,user_profile,user_repos,user_gists,user_orgs,user_events,user_subscriptions,user_following,user_followers,user_follows,org_profile,org_repos,org_events,is_org_member,repo_profile,repo_contributors,repo_stargazers,repo_forks,repo_issues,repo_releases,repo_path_contents,users_search,issues_search,commits_search,topics_search,repos_search,view_logs,read_log,delete_log,clear_logs,view_csv,read_csv,delete_csv,clear_csv,about}, --method {user_email,user_profile,user_repos,user_gists,user_orgs,user_events,user_subscriptions,user_following,user_followers,user_follows,org_profile,org_repos,org_events,is_org_member,repo_profile,repo_contributors,repo_stargazers,repo_forks,repo_issues,repo_releases,repo_path_contents,users_search,issues_search,commits_search,topics_search,repos_search,view_logs,read_log,delete_log,clear_logs,view_csv,read_csv,delete_csv,clear_csv,about}
-                        method
+  -i, --initialise, --initialize {user-email,
+                                  user-profile,
+                                  user-repos,
+                                  user-gists,
+                                  user-orgs,
+                                  user-events,
+                                  user-subscriptions,
+                                  user-following,
+                                  user-followers,
+                                  user-follows,
+                                  org-profile,
+                                  org-repos,
+                                  org-events,
+                                  is-org-member,
+                                  repo-profile,
+                                  repo-contributors,
+                                  repo-stargazers,
+                                  repo-forks,
+                                  repo-issues,
+                                  repo-releases,
+                                  repo-path-contents,
+                                  users-search,
+                                  issues-search,
+                                  commits-search,
+                                  topics-search,
+                                  repos-search,
+                                  view-logs,
+                                  read-log,
+                                  delete-log,
+                                  clear-logs,
+                                  view-csv,
+                                  read-csv,
+                                  delete-csv,
+                                  clear-csv,
+                                  about}            
+                        init method
   -a, --about           show program's about information
   -c, --colours, --colors
                         pass to run octosuite-cli with colours enabled
   -csv, --log-to-csv    log output to a csv file
-  -f CSV_FILE, --file CSV_FILE
-                        filename (used with logs/csv management arguments)
+  -f FILE, --file FILE  filename (used with logs/csv management arguments)
   -l LIMIT, --limit LIMIT
                         output limit (used with methods that return results in bulk) (default: 10)
   -o ORGANISATION, --organisation ORGANISATION, --organization ORGANISATION
                         organisation name
   -pn PATH_NAME, --path-name PATH_NAME
-                        path name (used with repo_path_contents)
+                        path name (used with repo-path-contents)
   -q QUERY, --query QUERY
                         query (used with search arguments)
   -r REPOSITORY, --repository REPOSITORY
                         repository name
   -u USERNAME, --username USERNAME
                         username
-  -ub USERNAME_B, --username_b USERNAME_B
-                        username_b (used with user_follows)
+  -ub USERNAME_B, --username-b USERNAME_B
+                        username-b (used with user-follows)
   -v, --version         show program's version number and exit
 ```
